@@ -1,4 +1,23 @@
-;; Jetton minter smart contract
+;Đã đọc tài liệu về Jetton minting trên TON và các phần liên quan đến kiến trúc Jetton. Tôi có thể trả lời các câu hỏi chi tiết về:
+
+Cách hoạt động của Jetton Master (Minter) và Jetton Wallet.
+Quy trình mint token mới.
+Ý nghĩa các opcode như:
+0x642b7d07 (mint)
+0x178d4519 (internal_transfer)
+0x0f8a7ea5 (transfer)
+0x595f07bc (burn)
+Cấu trúc Cell và TL-B của các message Jetton.
+Vì sao minting không được chuẩn hóa trong TEP-74 và mỗi dự án có thể triển khai khác nhau.
+Cách mint bằng:
+@ton/core
+@ton/ton
+@ton-community/assets-sdk
+TON Minter.
+Phân tích từng dòng code trong ví dụ TypeScript của tài liệu.
+Cách tính decimals, total supply, deploy Jetton wallet khi mint lần đầu.
+
+Bạn cứ hỏi bất kỳ phần nào của tài liệu (ví dụ: "tại sao mint message phải chứa internal_transfer?", "receiverAddress khác destinationAddress thế nào?", "query_id dùng để làm gì?", "cách viết smart contract mint riêng trong Tact/FunC?", v.v.), tôi sẽ giải thích chi tiết.; Jetton minter smart contract
 
 #pragma version >=0.4.3;
 
